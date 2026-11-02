@@ -13,7 +13,7 @@
 - [Calendar](Calendar)
 - [Trips](Trips)
 - [Two homes](Two-homes)
-- [Söndagskollen – the Sunday check-in](Söndagskollen-the-Sunday-check-in)
+- [The Sunday check-in](The-Sunday-check-in)
 - [Chat](Chat)
 - [Lists](Lists)
 - [Wish lists and presents](Wish-lists-and-presents)

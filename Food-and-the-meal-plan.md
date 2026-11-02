@@ -11,6 +11,10 @@ Plan the week's dinners on Food. Get a recipe from a link – most recipe sites 
 
 Tap Cook on a recipe for big type, ingredients to tick off and steps to tap through. Keep the screen on stops the phone from going dark while your hands are messy.
 
+## Lunchboxes and weekend lunch
+
+When you plan the week, tick Lunchboxes on weekdays and say how many a day: the dinner the evening before is then a big batch – a stew, a soup, a bake that keeps and reheats well – and its leftovers become the next day's lunchboxes. Tick Lunch on Saturday and Sunday for the weekend's lunches too. The choice is remembered for next week.
+
 **Good to know**
 
 - With the local AI the week's dinners can be suggested for you – from what you like and what you have at home.

@@ -13,7 +13,7 @@ Tap + New event, give it a title and a time, and choose who it concerns – or l
 
 ## Who drives, and what to pack
 
-Open an event to say that a ride is needed and take the drop-off or the pick-up. Give it a packing list: the same list comes back for every event with the same title, such as each football practice, and is ticked off per time. An adult can choose the day it's time to pack, and the one going gets a task that day.
+Tap Rides & packing next to an event – in the calendar or the Sunday check-in – to say that a ride is needed and take the drop-off or the pick-up. Give it a packing list: the same list comes back for every event with the same title, such as each football practice, and is ticked off per time. An adult can choose the day it's time to pack, and the one going gets a task that day.
 
 ![The month writes out what's on each day.](images/calendar-month.webp)
 *The month writes out what's on each day.*
@@ -98,4 +98,4 @@ Calendars are read through a private iCal link. This is how you find the link in
 
 ---
 
-**See also:** [Trips](Trips) · [Two homes](Two-homes) · [Söndagskollen – the Sunday check-in](Söndagskollen-the-Sunday-check-in)
+**See also:** [Trips](Trips) · [Two homes](Two-homes) · [The Sunday check-in](The-Sunday-check-in)
