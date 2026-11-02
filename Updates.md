@@ -1,6 +1,6 @@
 <!-- Made from frontend/src/help/en.ts by frontend/scripts/help-wiki.ts – edit the help centre, not this page. -->
 
-*Security fixes for the server's parts, by themselves – and the gateways' versions.*
+*Smooth Family and the server's parts, by themselves – and the gateways' versions.*
 
 > For the server admin.
 
@@ -8,6 +8,10 @@ The database, Redis, the web server and the search engine get security fixes bet
 
 ![Versions, the window and the gateways.](images/serverupdates.webp)
 *Versions, the window and the gateways.*
+
+## Smooth Family itself
+
+Choose a channel under Smooth Family itself, and the server updates the app too, at the same time as the rest: Stable follows the releases, Beta every change as soon as it is done. Only versions signed by the project are put in, the database is saved first, and if the new version doesn't start, the old one and its database come back. Off until you choose – looking is a call to GitHub.
 
 The Gateways card shows every gateway on the server, the version each reported and whether it updates itself – so you see that all are up to date.
 
