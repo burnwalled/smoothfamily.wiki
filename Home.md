@@ -20,6 +20,8 @@ think about before you publish it on the internet – in [ACCESS.md](https://git
 - [Today](Today)
 - [Calendar](Calendar)
 - [Trips](Trips)
+- [Parties](Parties)
+- [Health](Health)
 - [Two homes](Two-homes)
 - [The Sunday check-in](The-Sunday-check-in)
 - [Chat](Chat)
@@ -34,6 +36,7 @@ think about before you publish it on the internet – in [ACCESS.md](https://git
 
 ### Points and children
 
+- [School](School)
 - [Tasks and points](Tasks-and-points)
 - [Allowance and savings](Allowance-and-savings)
 - [The reward shop and achievements](The-reward-shop-and-achievements)

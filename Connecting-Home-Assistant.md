@@ -7,7 +7,7 @@
 Home Assistant in the same home as the Smooth Family server is connected directly, with its address and a long-lived token. Another home – the cabin – is connected through the gateway instead, without opening any port there.
 
 1. In Home Assistant: your profile → Security → Long-lived access tokens → Create token. Copy it.
-2. In Smooth Family: Family settings → Sharing and connections → Smart home.
+2. In Smooth Family: Family settings → Connections → Smart home.
 3. Enter the address, e.g. http://homeassistant.local:8123, and the token, and tap Connect.
 4. Add the devices that should show, and link the home to the right property.
 

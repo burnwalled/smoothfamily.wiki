@@ -9,7 +9,7 @@ The emergency cards hold the most important facts if something happens: allergie
 
 ## A babysitter or the grandparents
 
-Make a guest link under Family settings → Sharing: it shows the emergency cards, and what you choose of the calendar and the lists, for some hours or days – then it stops by itself.
+Make a guest link under Family settings → Family members: it shows the emergency cards, and what you choose of the calendar and the lists, for some hours or days – then it stops by itself.
 
 ## Medicines
 

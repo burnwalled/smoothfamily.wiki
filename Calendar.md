@@ -13,7 +13,7 @@ Tap + New event, give it a title and a time, and choose who it concerns – or l
 
 ## Who drives, and what to pack
 
-Tap Rides & packing next to an event – in the calendar or the Sunday check-in – to say that a ride is needed and take the drop-off or the pick-up. Give it a packing list: the same list comes back for every event with the same title, such as each football practice, and is ticked off per time. An adult can choose the day it's time to pack, and the one going gets a task that day.
+Tap Rides & packing next to an event – in the calendar or the Sunday check-in – to say that a ride is needed and take the drop-off or the pick-up – or, with Someone else, write who outside the family drives, such as a teammate's parent. Give it a packing list: the same list comes back for every event with the same title, such as each football practice, and is ticked off per time. An adult can choose the day it's time to pack, and the one going gets a task that day.
 
 ![The month writes out what's on each day.](images/calendar-month.webp)
 *The month writes out what's on each day.*
@@ -71,6 +71,29 @@ Calendars are read through a private iCal link. This is how you find the link in
 </details>
 
 <details>
+<summary>MyClub (club and team calendar)</summary>
+
+1. Open the club's website on MyClub (clubname.myclub.se) and go to the team's calendar, or the page about subscribing to the calendar.
+2. Copy the subscription link. A team's looks like webcal://calendar.myclub.se/public/teams/12345/calendar.ics – the whole club's has /public/clubs/ instead.
+3. Paste the link in Smooth Family.
+
+> Can't find the link? Ask the team leader for the calendar's subscription link – it's the same one the club gives for iPhone and Google. Add one subscription per team, give each its own color, and choose the child it concerns.
+
+</details>
+
+<details>
+<summary>laget.se (club and team calendar)</summary>
+
+1. Open the team's page on laget.se, for example laget.se/TeamName.
+2. Go to Kalender (calendar) and click Prenumerera (subscribe) below the calendar.
+3. Copy the link. It looks like webcal://cal.laget.se/TeamName.ics – the same name as in the team's laget.se address.
+4. Paste the link in Smooth Family.
+
+> The calendar from laget.se covers a month back and six months ahead. Add one subscription per team, give each its own color, and choose the child it concerns.
+
+</details>
+
+<details>
 <summary>Add the link in Smooth Family</summary>
 
 1. Open the profile menu (top right) → Family settings → Calendar subscriptions.
@@ -95,6 +118,10 @@ Calendars are read through a private iCal link. This is how you find the link in
 
 - Subscribed calendars are read-only and refresh every 15 minutes.
 - Your own calendar can be added to your phone with the subscription link under My profile.
+
+## Red days
+
+The country's public holidays are in the calendar as red days, with the eves that work like them (Christmas Eve, Midsummer Eve …) in a lighter red. Choose the country – or turn them off – under Family settings → Everyday. For another country, add a public holiday calendar as a subscription.
 
 ---
 

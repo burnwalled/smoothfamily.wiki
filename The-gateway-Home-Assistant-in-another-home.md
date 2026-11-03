@@ -8,7 +8,7 @@ The gateway runs next to the other home's Home Assistant and calls your Smooth F
 
 ## 1. Make a pairing code
 
-Family settings → Sharing and connections → Smart home → Add a home through the add-on. Give it a name and choose the property; the eight-character code is valid for 24 hours.
+Family settings → Connections → Smart home → Add a home through the add-on. Give it a name and choose the property; the eight-character code is valid for 24 hours.
 
 ![A home through the gateway, with its version.](images/gateway.webp)
 *A home through the gateway, with its version.*

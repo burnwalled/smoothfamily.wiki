@@ -15,7 +15,7 @@ Tap a member for everything about them in one place: name, colour and picture, a
 
 ## What's where
 
-Family members: everyone, each with a page of their own (sign-in, apps, language, picture – and a child's birthday, allowance, little ones' mode, two homes, medicines and emergency card), and other people without an account for their birthdays. Everyday: calendars, the home, Today's sources, the points' rules, the household's emergency card and the pets' medicines. Kitchen display. Sharing and connections: guest links, the smart home and the local AI. Security and data: backups and export.
+Family members: everyone, each with a page of their own (sign-in, apps, language, picture – and a child's birthday, allowance, little ones' mode, two homes, medicines and emergency card), other people without an account for their birthdays, and guest links for a babysitter or the grandparents. Everyday: calendars, the home, Today's sources, the points' rules, the household's emergency card and the pets' medicines. Kitchen display. Family members: the smart home and the local AI. Security and data: backups and export.
 
 **Good to know**
 
