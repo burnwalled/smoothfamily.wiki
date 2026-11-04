@@ -7,6 +7,10 @@ Each pet has its vet visits and vaccinations, reminded when they're due, and a b
 ![A pet with its care.](images/pets.webp)
 *A pet with its care.*
 
+**Good to know**
+
+- A task can repeat every workday (Monday–Friday that aren't red days) or every weekend day and red day – walking the dog, feeding the cat. The red days follow the family's country, so Christmas, Easter and Midsummer's Eve count as weekend by themselves.
+
 ---
 
 **See also:** [Tasks and points](Tasks-and-points) · [Emergency cards and medicines](Emergency-cards-and-medicines)
